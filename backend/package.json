@@ -27,7 +27,7 @@
     "@keyv/redis": "^5.1.1",
     "@nestjs/cache-manager": "^3.0.1",
     "@nestjs/common": "^11.1.6",
-    "@nestjs/core": "^11.1.6",
+    "@nestjs/core": "^11.1.18",
     "@nestjs/mapped-types": "^2.1.0",
     "@nestjs/platform-express": "^11.1.6",
     "@nestjs/swagger": "^11.2.0",
@@ -67,7 +67,7 @@
     "tsconfig-paths": "^4.2.0",
     "typescript": "^5.9.2",
     "typescript-eslint": "^8.40.0",
-    "vitest": "^0.34.5"
+    "vitest": "^4.1.0"
   },
   "jest": {
     "moduleFileExtensions": [
